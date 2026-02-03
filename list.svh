@@ -1,0 +1,26 @@
+`include"uvm_pkg.sv"
+import uvm_pkg::*;
+
+`include "fifo_common.sv"
+`include "async_fifo.sv"
+ `include "interface.sv"
+ `include "sequence_item.sv"
+ `include "rd_sequence.sv"
+ `include "wr_sqr.sv"
+  `include "rd_sequencer.sv"
+ `include "wr_sequence.sv" 
+  `include "rd_seq.sv"
+  `include "wr_drv.sv"
+  `include "rd_driver.sv"
+  `include "wr_mon.sv"
+  `include "rd_mon.sv"
+   `include "wr_cov.sv"
+   `include "rd_cov.sv"
+   `include "wr_agent.sv"
+   `include "rd_agent.sv"
+   `include "scrbd.sv"
+   `include "fifo_env.sv"
+   `include "base_test.sv"
+   `include "top.sv"
+
+    
